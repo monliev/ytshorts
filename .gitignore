@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# shorts_agent specific
+/outputs/
+/temp/
+gemini_diagnostic.json
+*.bak
+/bin/
